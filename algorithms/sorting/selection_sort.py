@@ -9,17 +9,6 @@ def selection_sort(arr):
                 min_index = j
         arr[i], arr[min_index] = arr[min_index], arr[i]
 
-def selection_sort2(arr):
-    arr_length = len(arr)
-
-    for i in range(arr_length - 1):
-        main_index = i
-        
-        for j in range(i + 1, arr_length):
-            if arr[j] < arr[main_index]:
-                main_index = j
-        arr[i], arr[main_index] = arr[main_index], arr[i]
-
 def print_array(arr):
     for val in arr:
         print(val, end=" ")
@@ -31,7 +20,7 @@ if __name__ == "__main__":
     print("Original array: ", end="")
     print_array(arr)
     
-    selection_sort2(arr)
+    selection_sort(arr)
     
     print("Sorted array: ", end="")
     print_array(arr)
