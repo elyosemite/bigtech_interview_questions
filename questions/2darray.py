@@ -1,10 +1,3 @@
-def traversal_linear(matrix):
-    rows = len(matrix)
-    cols = len(matrix[0])
-
-    for i in range(rows): # for each row
-        for j in range(cols): # for each column
-            print(matrix[i][j])
 """
 Matrix traversal with a specific format
 """
@@ -29,4 +22,10 @@ def find_max_hourglass(matrix):
                 max_sum = current_sum
     return max_sum
 
-traversal_linear([[1,2,3], [4,5,6], [7,8,9]])
+print(find_max_hourglass([
+    [-9, -9, -9,  1, 1, 1 ],
+    [0, -9,  0,  4, 3, 2],
+    [-9, -9, -9,  1, 2, 3],
+    [0,  0,  8,  6, 6, 0],
+    [0,  0,  0, -2, 0, 0],
+    [0,  0,  1,  2, 4, 0]]))
